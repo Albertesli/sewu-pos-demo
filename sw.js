@@ -1,5 +1,5 @@
 // Build injects a unique version so an old shell is not mixed with new assets.
-const CACHE='sewu-shell-1798139678470';
+const CACHE='sewu-shell-1798174485215';
 // The app may be served from the site root or from a folder such as /sewu-pos/.
 const BASE=new URL('./',self.location).href;
 // On a weak signal, open the stored shell instead of leaving the cashier on a blank page.
